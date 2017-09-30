@@ -18,7 +18,7 @@ The Coastal Collaboration is a network of four organizations that cover coastal 
 
 **Considerations**
 
-This functionality can easily be over complicated and will be built out as further features and needs are identified. The initial version of the platform will focus on three main utilities for networks:
+This functionality can easily be over complicated and will be built out as further features and needs are identified. The initial version of the platform will focus on two main utilities for networks:
 - creating connections between organizations for sharing and receiving content from partners.
 - creating connections between organizations for collaborating on content.
 
