@@ -1,17 +1,17 @@
-#Data Model
+# Data Model
 
 ## Actors & Associations
 - User
 - Organization
 - Network
 
-##Content
+## Content
 - Project
 - Series
 - Story
 - Facet
 
-##Assets
+## Assets
 - ImageAsset
 - DocumentAsset
 - AudioAsset
@@ -19,14 +19,14 @@
 - GoverningDocumentAsset
 - ProjectDocumentAsset
 
-##Notes
+## Notes
 - Notes
 
-##Communication
+## Communication
 - Comment
 - Discussion
 
-##CopyRecords
+## CopyRecords
 - SeriesCopyRecord
 - StoryCopyRecord
 - FacetCopyRecord
