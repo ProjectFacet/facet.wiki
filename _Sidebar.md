@@ -1,7 +1,7 @@
 # Data Model
 
 ## Actors & Associations
-- User
+- [User](https://github.com/ProjectFacet/facet/wiki/User)
 - Organization
 - Network
 
