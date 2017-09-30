@@ -3,7 +3,7 @@
 ## Actors & Associations
 - [User](https://github.com/ProjectFacet/facet/wiki/User)
 - [Organization](https://github.com/ProjectFacet/facet/wiki/Organization)
-- Network
+- [Network](https://github.com/ProjectFacet/facet/wiki/Network)
 
 ## Content
 - Project
