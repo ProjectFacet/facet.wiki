@@ -1,4 +1,4 @@
-A **User** is an individual on the site.
+A **User** is an individual on the platform.
 
 - Users are connected to an organization when an organization adds the user to their team.
 
