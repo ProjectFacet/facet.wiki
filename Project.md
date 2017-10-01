@@ -12,9 +12,8 @@ TK
 
 **Considerations**
 
-The initial version of the platform will focus on two main utilities for networks:
-- creating connections between organizations for sharing and receiving content from partners.
-- creating connections between organizations for collaborating on content.
+The initial version of the platform will focus on two main utilities for projects:
+- creating connections between organizations for projects (larger than single story collaborations) with partners.
 
 There are some questions to be more fully explored around:
 TK
