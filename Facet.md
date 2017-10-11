@@ -9,9 +9,7 @@ A **Facet** is a particular version of a story. For example, if the idea of a st
 TK
 
 **Considerations**
-
-The initial version of the platform will focus on two main utilities for projects:
-- creating connections between organizations for projects (larger than single story collaborations) with partners.
+TK
 
 There are some questions to be more fully explored around:
 TK
