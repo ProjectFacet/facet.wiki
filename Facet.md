@@ -37,7 +37,7 @@ TK
 - audio
 - video
 
-***Optional***
+***Additional***
 
 - slug
 - excerpt
