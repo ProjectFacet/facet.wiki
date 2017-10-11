@@ -6,10 +6,10 @@
 - [Network](https://github.com/ProjectFacet/facet/wiki/Network)
 
 ## Content
-- Project
+- [Project](https://github.com/ProjectFacet/facet/wiki/Project)
 - Series
 - Story
-- Facet
+- [Facet](https://github.com/ProjectFacet/facet/wiki/Facet)
 
 ## Assets
 - ImageAsset
