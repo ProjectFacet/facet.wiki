@@ -22,10 +22,13 @@ TK
 
 story
 - the story that the facet is associated with. Facets are always connected to one story.
+
 owner
 - the user that created the facet.
+
 title
 - the publishable title of the facet.
+
 editor
 - 
 credit
