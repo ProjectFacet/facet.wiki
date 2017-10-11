@@ -31,31 +31,45 @@ title
 
 editor
 - 
+
 credit
 - 
+
 team
 - 
+
 description
 - 
+
 content
 -
+
 status
 -
+
 edit date
 -
+
 run date
 -
+
 correction / update note
 -
+
 keywords / tags
 -
+
 graphics
 -
+
 documents
 -
+
 audio
 -
+
 video
+-
 
 ***Additional***
 
