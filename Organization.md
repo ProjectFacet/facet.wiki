@@ -11,7 +11,7 @@ An **Organization** is a company or news organization on the platform.
 
 ---
 
-**Organization Stories**
+**Organization Use Cases**
 
 ***Organization: Internal collaboration (Included as Base Functionality.)***
 
