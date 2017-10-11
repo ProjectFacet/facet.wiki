@@ -18,36 +18,54 @@ TK
 
 **Fields**
 
-***Default***
+***Default | All facets have these fields available in the UI***
 
-- title
-- credit
-- editor
-- description
-- content
-- status
-- edit date
-- run date
-- correction / update note
-- keywords / tags
-- graphics
-- documents
-- audio
-- video
+story
+- the story that the facet is associated with. Facets are always connected to one story.
+o
+
+title
+- 
+editor
+- 
+credit
+- 
+team
+- 
+description
+- 
+content
+-
+status
+-
+edit date
+-
+run date
+-
+correction / update note
+-
+keywords / tags
+-
+graphics
+-
+documents
+-
+audio
+-
+video
 
 ***Additional***
 
 - slug
 - excerpt
 - dateline
-- contributors
 - share note
 - topic code
 - content license
 - wordcount
 - length
 - related links
-- github link
+- github repo link
 - sources
 
 ***Web***
