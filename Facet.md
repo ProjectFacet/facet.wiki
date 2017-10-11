@@ -20,6 +20,65 @@ TK
 
 **Fields**
 
-***Facet***
+***Default***
 
-TK
+- title
+- credit
+- editor
+- description
+- content
+- status
+- edit date
+- run date
+- correction / update note
+- keywords / tags
+- graphics
+- documents
+- audio
+- video
+
+***Optional***
+
+- slug
+- excerpt
+- dateline
+- contributors
+- share note
+- topic code
+- content license
+- wordcount
+- length
+- related links
+- github link
+- sources
+
+***Web***
+
+- pull quotes
+- embed links
+
+***Audio***
+
+- edit notes
+- guests
+- pronunciation guide
+
+***Print***
+
+- pull quotes
+- sidebar
+
+***Video***
+
+- producer
+- series title
+- episode title/subtitle
+- episode number
+- rights
+- guests
+- logline
+- tape datetime
+- sponsors
+- distribution
+- locations
+- pronunciation guide
