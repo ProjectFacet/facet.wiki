@@ -23,11 +23,6 @@ TK
 owner
 - The user that created the facet.
 
-`owner = models.ForeignKey(
-        User,
-        related_name='facetowner'
-    )`
-
 organization
 - The organization that owns this facet.
 
@@ -91,45 +86,84 @@ video
 
 ***Additional***
 
-- slug
-- excerpt
-- dateline
-- share note
-- topic code
-- content license
-- wordcount
-- length
-- related links
-- github repo link
-- sources
+slug
+- Short reference to the facet.
+
+excerpt
+- Defined excerpt from the facet.
+
+dateline
+- Where and when the facet was created.
+
+share note
+- Information for organizations making a copy of the facet.
+
+topic code
+- Unique code as needed to designate topic or coverage.
+
+content license
+- A choice of existing possible content licenses.
+- Public Domain, Creative Commons-Attribution, Creative Commons-Attribution + ShareAlike, Creative Commons Attribution + Noncommercial, Creative Commons Attribution + NoDerivatives, Creative Commons Attribution + Noncommercial + ShareAlike, Creative Commons Attribution + Noncommercial + NoDerivatives
+
+TODO
+custom usage agreement
+- Organization defined usage terms.
+
+wordcount
+- Wordcount for text-based facets.
+
+length
+- Length of facet for audio or video.
+
+related links
+- Relevant links that can be included with the facet.
+
+github repo link
+- Link to code for any custom feature.
+
+sources
+- List of sources cited in the facet.
 
 ***Web***
 
-- pull quotes
-- embed links
+pull quotes
+- List of quotes and attributions to be used as pull quotes.
+
+embed links
+- The necessary information to embed something like a Tweet, FB post, map or video.
 
 ***Audio***
 
-- edit notes
-- guests
-- pronunciation guide
+edit notes
+- Information regarding allowable extent of editing and suggestions for specific kinds of edits.
+
+guests
+- List of guests and sources that appear in actualities.
+
+pronunciation guide
+- Information about pronouncing names or potentially difficult words.
 
 ***Print***
 
-- pull quotes
-- sidebar
+sidebar
+- Content separate from body text meant for sidebar or inset presentation.
 
 ***Video***
 
-- producer
-- series title
-- episode title/subtitle
-- episode number
-- rights
-- guests
-- logline
-- tape datetime
-- sponsors
-- distribution
-- locations
-- pronunciation guide
+series title
+- Title of the video series.
+
+episode number
+- If the video is part of a series, the episode number.
+
+rights
+- Information regarding the usage of the video if shared.
+
+tape datetime
+- Tape date and time.
+
+sponsors
+- Video sponsors if any.
+
+locations
+- Shoot locations.
