@@ -23,6 +23,11 @@ TK
 owner
 - The user that created the facet.
 
+`owner = models.ForeignKey(
+        User,
+        related_name='facetowner'
+    )`
+
 organization
 - The organization that owns this facet.
 
@@ -30,7 +35,7 @@ original
 - True or False of whether this facet was originally created by a user of the organization.
 
 creation_date
-- The day and time the facet was created.
+- The date and time the facet was created.
 
 ***Default | All facets have these fields available in the UI***
 
