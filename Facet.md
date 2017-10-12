@@ -18,58 +18,71 @@ TK
 
 **Fields**
 
+***System completed | The user does not enter the values for these fields.***
+
+owner
+- The user that created the facet.
+
+organization
+- The organization that owns this facet.
+
+original
+- True or False of whether this facet was originally created by a user of the organization.
+
+creation_date
+- The day and time the facet was created.
+
 ***Default | All facets have these fields available in the UI***
 
 story
-- the story that the facet is associated with. Facets are always connected to one story.
-
-owner
-- the user that created the facet.
+- The story that the facet is associated with. Facets are always connected to one story.
 
 title
-- the publishable title of the facet.
+- The publishable title of the facet.
 
 editor
-- 
+- The user(s) responsible for editing the facet.
 
 credit
-- 
+- The users that should be the publicly listed credit for the facet.
 
 team
-- 
+- All users that participated in the creation of the facet.
+- Will require renaming from contributor to team in Facet and FacetContributors to FacetTeam.
 
 description
-- 
+- Internal use description for a Facet.
 
 content
--
+- Primary content of the facet like article text, radio script, etc.
 
 status
--
+- The current status of a fact.
+- Draft, Pitch, In Progress, Edit, Revision, Needs Review, Ready
 
 edit date
--
+- The date and time the facet is due for editing.
 
 run date
--
+- The estimated date and time the facet will be published on its respective platform.
 
-correction / update note
--
+updates or corrections
+- Text commenting regarding any updates or corrections made to the facet.
 
 keywords / tags
--
+- List of keywords for returning the facet in search or for later classification or grouping.
 
 graphics
--
+- Images associated with the facet. These assets will be published.
 
 documents
--
+- Documents associated with the facet. These assets will be published.
 
 audio
--
+- Audio associated with the facet. These assets will be published.
 
 video
--
+- Video associated with the facet. These assets will be published.
 
 ***Additional***
 
