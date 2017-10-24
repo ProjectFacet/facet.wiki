@@ -14,9 +14,23 @@ A **User** is an individual on the platform.
 
 Madison is an editor at Criterion News. Madison creates a user account for herself and then an organization account for Criterion News. Madison can add members of her team to Criterion by entering their email addresses and  other details. Madison's team members receive an email confirming their addition and giving them a link to login with a temporary password. The team member can now log into the site and update their password, edit their profile and participate in the platform as a member of Criterion News team. Content created as a team member is associated with the organization the user is associated with.
 
-- A user can be a member of multiple teams. 
+- A team user can be a member of multiple teams. 
 - The user can use different emails for each team or the same email across teams.
 - The user must use a unique password for each team.
+
+A team user can see and do many things as part of an organization.
+- A team user can see a dashboard of all organization content including shared and collaborative projects, series and stories.
+- A team user can see sensitive items that they are on the team for.
+- A team user can edit most things.
+- A team user is visible to other members of the organization and to other organizations that are partnered with their organization.
+
+Within an organization, a team user can be one of three things: admin, editor, staff.
+
+A staff user can create and edit content, add assets, create and edit projects, series, stories, facets, tasks, events and notes. A staff user can be assigned to teams and participate in most things.
+
+An editor can do everything a staffer can do plus be listed publicly to receive pitches from independent users, add freelancers to a "trusted/ongoing contributors (name tbd)" list and assign those freelancers to existing projects, series, stories, etc. (Mechanism for including freelancers in more complex relationship than just assigning single-instance content)
+
+An admin can do everything a staff user and editor can do plus make changes to the organization itself, create networks, invite organizations to join networks, create and edit all other users.
 
 ***Independent User: A user who is on the platform as a freelance contributor***
 
