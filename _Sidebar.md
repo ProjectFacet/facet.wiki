@@ -16,18 +16,25 @@
 - DocumentAsset
 - AudioAsset
 - VideoAsset
-- GoverningDocumentAsset
-- ProjectDocumentAsset
+- SimpleImage
+- SimpleDocument
+- SimpleAudio
+- SimpleVideo
 
 ## Notes
 - Notes
+
+## Tasks
+- Tasks
+
+## Events
+- Events
 
 ## Communication
 - Comment
 - Discussion
 
 ## CopyRecords
-- SeriesCopyRecord
 - StoryCopyRecord
 - FacetCopyRecord
 - ImageAssetCopyRecord
