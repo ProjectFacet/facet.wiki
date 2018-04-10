@@ -14,7 +14,7 @@ A User is able to switch between accounts on the platform by signing in and out 
 
 **User Stories**
 
-***Organization User: A User who is associated with and Organization on the platform***
+***Organization User: A User who is associated with an Organization on the platform***
 
 Madison is an editor at Criterion News. Madison creates a User account for herself and then an organization account for Criterion News. Madison can add members of her team to Criterion by entering their email addresses and other details. Madison's team members receive an email that confirms their addition and provides a link to login with a temporary password. The team member can now log into the site and update their password, edit their profile and participate in the platform as a member of the Criterion News team. Content created by an organization member is associated with the User's organization.
 
