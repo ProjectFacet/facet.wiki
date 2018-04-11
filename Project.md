@@ -1,8 +1,7 @@
-A **Project** is large-scale organizational component made up of or stories. The primary use is as an organizational mechanism for complex collaborative projects. 
+A **Project** is large-scale organizational component made up of stories. The primary use is as an organizational mechanism for complex collaborative projects. 
 
 Projects can have associated:
-- Stories
-- Image Assets, Document Assets, Audio Assets, Video Assets
+- Stories (And by extension, Facets and Image Assets, Document Assets, Audio Assets, Video Assets)
 - Notes
 - Tasks
 - Events (& Calendar)
