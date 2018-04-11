@@ -8,7 +8,7 @@
 ## Content
 - [Project](https://github.com/ProjectFacet/facet/wiki/Project)
 - [Series](https://github.com/ProjectFacet/facet/wiki/Series)
-- [Story] (https://github.com/ProjectFacet/facet/wiki/Story)
+- [Story](https://github.com/ProjectFacet/facet/wiki/Story)
 - [Facet](https://github.com/ProjectFacet/facet/wiki/Facet)
 
 ## Assets
