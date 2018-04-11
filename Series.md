@@ -1,11 +1,11 @@
 A **Series** is an organizational component made up multiple stories. The primary use is as an organizational mechanism for ongoing coverage or group coverage on a similar or singular topic. 
 
 Series can have associated:
-- Stories (And by extension, Facets and Image Assets, Document Assets, Audio Assets, Video Assets)
+- Stories *(And by extension, Facets and Image Assets, Document Assets, Audio Assets, Video Assets)*
 - Notes
 - Tasks
-- Events (& Calendar)
-- Simple Images, Simple Documents (images and documents used for the Series but not intended for publishing)
+- Events *(& Calendar)*
+- Simple Images, Simple Documents *(images and documents used for the Series but not intended for publishing)*
 
 Series can be collaborate on with a network or specific partners from a network. 
 
@@ -42,7 +42,7 @@ organization
 - Organization of the User that created the Series.
 
 team
-- Users directly affiliated with the Series. (TK Functionality: Users in team fields will receive notifications regarding updates, edits, etc)
+- Users directly affiliated with the Series. *(TK Functionality: Users in team fields will receive notifications regarding updates, edits, etc)*
 
 creation_date
 - The date and time the Series was created on the platform.
@@ -57,7 +57,7 @@ collaborate_with
 - Select Organizations from Network memberships to include in the collaboration.
 
 archived
-- Archiving a Series, removes it from the dashboard without deleting any of the content. (Functionality to consider, should archiving freeze editing of all fields?)
+- Archiving a Series, removes it from the dashboard without deleting any of the content. *(Functionality to consider, should archiving freeze editing of all fields?)*
 
 notes
 - Notes associated with a Series that are viewable to all team Users of the Series.
@@ -66,4 +66,4 @@ website
 - Distinct website for the Series or direct URL to the page the Series lives at online.
 
 discussion
-- The discussion and comments associated with a Series. All Users can participate (TK Functionality: Team Users will get notifications for new comments. )
+- The discussion and comments associated with a Series. All Users can participate *(TK Functionality: Team Users will get notifications for new comments. )*
