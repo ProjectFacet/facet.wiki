@@ -14,7 +14,7 @@ A **Network** is a collection of organizations on the platform.
 
 ***Network: Collaboration and sharing***
 
-The Coastal Collaboration is a network of four organizations that cover coastal communities and regularly report on issues of common interest to all of their respective audiences. Through the Coastal Collaboration, the member organizations trade content amongst themselves governed by a common agreement. The member organizations also sometimes collaborate with one or more of the other member organizations and use the connection of the Coastal Collaboration for those collaborations.
+Example: The Coastal Collaboration is a network of four organizations that cover coastal communities and regularly report on issues of common interest to all of their respective audiences. Through the Coastal Collaboration, the member organizations trade content amongst themselves governed by a common agreement. The member organizations also sometimes collaborate with one or more of the other member organizations and use the connection of the Coastal Collaboration for those collaborations.
 
 **Considerations**
 
@@ -37,10 +37,10 @@ TK
 name
 - Should allow for diacritic marks, spaces and hyphenation.
 
-owner
+owner_organization
 - Organization of the User that created the network.
 
-description
+network_description
 - Short profile description of the network.
 
 logo
@@ -49,5 +49,8 @@ logo
 creation_date
 - When the network was created on the platform.
 
-*TK (more to come)*
+organizations
+- The member Organizations
 
+notes
+- The Notes associated with the Network, viewable by all Users that are part of a member Organization.
