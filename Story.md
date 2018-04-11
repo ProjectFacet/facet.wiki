@@ -1,13 +1,13 @@
 A **Story** is an organizational component made up multiple stories. The primary use is as an organizational mechanism for ongoing coverage or group coverage on a similar or singular topic. 
 
-Story can have associated:
+A Story can have associated:
 - Facets *(And by extension Image Assets, Document Assets, Audio Assets, Video Assets)*
 - Notes
 - Tasks
 - Events *(& Calendar)*
 - Simple Images, Simple Documents *(images and documents used for the Story but not intended for publishing)*
 
-Story can be collaborate on with a network or specific partners from a network. 
+A Story can be collaborated on with a network or specific partners from a network. 
 
 ---
 
