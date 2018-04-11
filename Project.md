@@ -14,7 +14,7 @@ Projects can be shared with a network or specific partners from a network.
 
 ***Project***
 
-TK MOCKUP
+![Facet Project Dashboard UI](http://www.projectfacet.org/wp-content/uploads/2018/04/final_project-detail.png)
 
 **Considerations**
 
