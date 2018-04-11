@@ -55,3 +55,59 @@ Maria also contributes to a number of organizations as a freelance contributor. 
 This feels like an appropriate starting point, however, future improvements would include a better experience using multiple profiles as a team member and an independent contributor. Given how common it is for people within journalism to work and contribute to multiple organizations, this is an appropriate area to focus on user experience improvements over time.
 
 ---
+
+**Fields**
+
+***All Users***
+
+user_type
+- Choice of `admin`, `editor`, `staff` or `other`
+- Admins can do all things, editors can do almost all things, staff can do most things.
+- Other is the designation for users that have ContractorProfiles.
+
+first_name
+- The familiar name the User identifies by.
+- The acceptable name for attributing things briefly such as comments or images with more information available via hover or click.
+- Ex. "Madison," "Anna-Maria"
+
+last_name
+- surname of the user
+
+credit_name
+- The full name of the User as would be used for the credit/byline on content.
+- This is the name that is indexed by the search feature.
+- allows appropriate diacritic marks, spaces and hyphens for faithful representation of User's real name.
+
+name_pronounciation
+- Text field that allows a User to enter a comment regarding appropriate pronunciation of their name.
+
+chosen_pronoun
+- Field allowing User to select pronoun for appropriate third-person reference.
+
+phone
+- The contact phone number for the User.
+
+bio
+- A short bio that can be associated with User within the organization or attached to content.
+
+location
+- The User's primary location they are reporting from. 
+- Ex. A User covering the Pacific Northwest from Seattle would list Seattle here.
+
+expertise
+- List of skills and beat expertise that can be searched or filtered for.
+- Ex. municipal government, data visualization, photography
+
+photo
+- Headshot or profile image for easily identifying the User in the platform.
+
+website
+- link to User's portfolio website or comparable presence.
+- Ex. MadisonThomas.com or Medium.com/madisonthomas
+
+notes
+- A User's private notes.
+
+title
+- The User's professional title associated with that team.
+- Ex. "Reporter," "Senior Producer"
