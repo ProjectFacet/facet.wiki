@@ -1,0 +1,85 @@
+A **Story** is an organizational component made up multiple stories. The primary use is as an organizational mechanism for ongoing coverage or group coverage on a similar or singular topic. 
+
+Story can have associated:
+- Facets *(And by extension Image Assets, Document Assets, Audio Assets, Video Assets)*
+- Notes
+- Tasks
+- Events *(& Calendar)*
+- Simple Images, Simple Documents *(images and documents used for the Story but not intended for publishing)*
+
+Story can be collaborate on with a network or specific partners from a network. 
+
+---
+
+***Story***
+
+TK MOCKUP
+
+**Considerations**
+
+The initial version of the platform will focus on one main utility for series:
+- creating connections between relevant stories to better facilitate cohesive editing, management and use of shared assets.
+
+---
+
+**Fields**
+
+***Story***
+
+name
+- Should allow for diacritic marks, spaces and hyphenation.
+
+story_description
+- Short profile description.
+
+owner
+- The User who created the Story.
+
+organization
+- Organization of the User that created the Story.
+
+team
+- Users directly affiliated with the Story. *(TK Functionality: Users in team fields will receive notifications regarding updates, edits, etc)*
+
+creation_date
+- The date and time the Story was created on the platform.
+
+sensitive
+- A Story marked sensitive will not appear in dashboards of Users who are not the owner of the Story or on the team of the Story.
+
+original_story
+
+
+embargo
+
+
+embargo_datetime
+
+
+share
+
+
+share_with_date
+
+
+ready_to_share
+
+
+share_with
+
+
+collaborate
+- Indicates whether a Story is collaborative.
+
+collaborate_with
+- Select Organizations from Network memberships to include in the collaboration.
+
+archived
+- Archiving a Story removes it from the dashboard without deleting any of the content. *(Functionality to consider, should archiving freeze editing of all fields?)*
+
+notes
+- Notes associated with a Story that are viewable to all team Users of the Story.
+
+discussion
+- The discussion and comments associated with a Story. All Users can participate *(TK Functionality: Team Users will get notifications for new comments. )*
+
