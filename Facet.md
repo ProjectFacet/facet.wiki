@@ -4,15 +4,11 @@ A **Facet** is a particular version of a story. For example, if the idea of a st
 
 **Facet Use Case**
 
-***Facet: TK***
+Facets are intended to make it possible to keep the multiple versions of a story as may be needed for multiple platforms or ongoing coverage connected and easily managed in conjunction with one another.
 
-TK
+---
 
-**Considerations**
-TK
-
-There are some questions to be more fully explored around:
-TK
+![Facet Facet Detail](http://www.projectfacet.org/wp-content/uploads/2018/04/final_facetdetail.png)
 
 ---
 
