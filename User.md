@@ -11,6 +11,11 @@ A User is able to switch between accounts on the platform by signing in and out 
 *Example: `madison@criterionnews.com` can be associated with the Organization 'Criterion News', while the email `madisonthomas@email.com` could be associated with a ContractorProfile. When Madison is logged in with the first email, she has access to her organization and associated content and teams. When logged in with the latter email, she has access to her dashboard as a contractor.*
 
 ---
+![Facet User Profile Page](http://www.projectfacet.org/wp-content/uploads/2018/04/final_userprofile.png)
+
+A User's profile page displays biographic information and recent stories. When a User visits their own profile, they can also see their private Notes and their current tasks.
+
+---
 
 **User Stories**
 
