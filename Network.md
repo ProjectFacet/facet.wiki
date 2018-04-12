@@ -9,6 +9,19 @@ A **Network** is a collection of organizations on the platform.
 - Networks can host communication and notes that are available to the team members of all member organizations.
 
 ---
+![Facet Network List](http://www.projectfacet.org/wp-content/uploads/2018/04/final_networks.png)
+
+Organizations can own and be members of multiple networks.
+
+![Facet Network Detail](http://www.projectfacet.org/wp-content/uploads/2018/04/final_network-detail.png)
+
+In a Network, partner Organization Users can participate in discussions as well as track notes that are available to the whole Network.
+
+![Facet Network Story List](http://www.projectfacet.org/wp-content/uploads/2018/04/final_network-content.png)
+
+Users can view content available or soon to be available from Network partner Organizations.
+
+---
 
 **Network Use Case**
 
