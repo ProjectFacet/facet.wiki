@@ -13,7 +13,7 @@ A Story can be collaborated on with a network or specific partners from a networ
 
 ***Story***
 
-TK MOCKUP
+![Facet Story Detail Screenshot](http://www.projectfacet.org/wp-content/uploads/2018/04/final_story-detail.png)
 
 **Considerations**
 
