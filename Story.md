@@ -1,4 +1,4 @@
-A **Story** is an organizational component made up multiple stories. The primary use is as an organizational mechanism for ongoing coverage or group coverage on a similar or singular topic. 
+A **Story** is an organizational component made up of one or more facets. The primary use is as an organizational mechanism for the sole and/or different versions of a single story. (For example, a radio script and a text article) 
 
 A Story can have associated:
 - Facets *(And by extension Image Assets, Document Assets, Audio Assets, Video Assets)*
